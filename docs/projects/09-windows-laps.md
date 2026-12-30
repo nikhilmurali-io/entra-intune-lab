@@ -103,6 +103,18 @@ Investigation showed the old local `LabAdmin` account no longer existed after th
 - Disable or remove `LabAdmin` only after confirming the device can still be administered and recovered.
 - No rollback was performed.
 
-## Evidence note
+## Evidence
 
-Evidence should show policy settings, Succeeded status, local account enabled/automatically managed, and rotation metadata only. Never capture or publish the LAPS password.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![Windows LAPS policy settings all shown Succeeded, including backup directory, password age/complexity/length, and post-authentication actions.](../../evidence/09-laps-per-setting-succeeded.png)
+
+*Windows LAPS policy settings all shown Succeeded, including backup directory, password age/complexity/length, and post-authentication actions.*
+
+![LAPS escrow/rotation metadata showing last and next password rotation times. The password itself is not displayed.](../../evidence/09-laps-escrow-rotation.png)
+
+*LAPS escrow/rotation metadata showing last and next password rotation times. The password itself is not displayed.*
+
+![Local LabAdmin account shown Enabled and automatically managed. No password is shown.](../../evidence/09-labadmin-enabled.png)
+
+*Local LabAdmin account shown Enabled and automatically managed. No password is shown.*

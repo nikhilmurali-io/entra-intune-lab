@@ -162,6 +162,18 @@ The device configuration overview showed no device configuration policies. Confi
 - Do not delete the Autopilot record, Entra device, or Intune device without first deciding which VM copy will own the cloud identity going forward.
 - A full Autopilot deregistration/retire sequence was not performed or recorded.
 
-## Evidence note
+## Evidence
 
-Private evidence includes profile Assigned, OOBE sign-in, Intune Corporate/Compliant device, 7/7 compliance, and 7-Zip Installed. Redact serial number and primary-user sign-in name. Never publish the hardware hash, CSV, tenant domain, device IDs, or product IDs.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![Autopilot device with group tag LAB-Autopilot and Profile status Assigned. Serial number is redacted; no hardware hash is shown.](../../evidence/06-autopilot-profile-assigned.png)
+
+*Autopilot device with group tag LAB-Autopilot and Profile status Assigned. Serial number is redacted; no hardware hash is shown.*
+
+![After Autopilot provisioning, LAB-WIN11-AP01 is Intune-managed, Corporate, and Compliant. Primary-user sign-in name is redacted.](../../evidence/06-autopilot-device-corporate-compliant.png)
+
+*After Autopilot provisioning, LAB-WIN11-AP01 is Intune-managed, Corporate, and Compliant. Primary-user sign-in name is redacted.*
+
+![Post-Autopilot Managed Apps validation showing required 7-Zip Installed.](../../evidence/06-autopilot-7zip-installed.png)
+
+*Post-Autopilot Managed Apps validation showing required 7-Zip Installed.*

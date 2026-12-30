@@ -87,6 +87,14 @@ No policy value change was needed.
 - Sync and reboot the device after rollback if deadline/restart settings need to clear.
 - No rollback was performed; the ring remained part of the lab baseline.
 
-## Evidence note
+## Evidence
 
-Private evidence includes default settings, review/assignment, initial deadline errors, device configuration success, and final 19/19 per-setting success. Redact sign-in names and tenant identifiers before publishing.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![WIN-Update-Ring-Baseline review page showing settings and assignment to LAB-IT-Users.](../../evidence/03-update-ring-review-assignment.png)
+
+*WIN-Update-Ring-Baseline review page showing settings and assignment to LAB-IT-Users.*
+
+![Update-ring profile settings after reboot/sync: 19 of 19 records shown Succeeded.](../../evidence/03-update-ring-per-setting-succeeded.png)
+
+*Update-ring profile settings after reboot/sync: 19 of 19 records shown Succeeded.*

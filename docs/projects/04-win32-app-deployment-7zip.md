@@ -134,6 +134,14 @@ C:\ProgramData\Microsoft\IntuneManagementExtension\Logs\IntuneManagementExtensio
 - An Intune-driven uninstall test was deferred; 7-Zip was left installed because it was also used to validate Autopilot.
 - To roll back, change the assignment to Uninstall for the lab group or remove the Required assignment and use the configured uninstall path, then sync and verify Managed Apps and the local file system.
 
-## Evidence note
+## Evidence
 
-Private evidence covers source/tool folders, packaging output, app information, commands, requirements, detection rule, assignment, review, waiting status, success toast, Installed status, and device overview. Redact sign-in names, tenant domain, serial number, and management name before publishing.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![7-Zip Win32 app review page showing package, install/uninstall commands, requirements, detection rule, and Required assignment.](../../evidence/04-7zip-win32-review-create.png)
+
+*7-Zip Win32 app review page showing package, install/uninstall commands, requirements, detection rule, and Required assignment.*
+
+![Managed Apps validation showing 7-Zip 26.06 as Required install with Installation status Installed.](../../evidence/04-7zip-managed-apps-installed.png)
+
+*Managed Apps validation showing 7-Zip 26.06 as Required install with Installation status Installed.*

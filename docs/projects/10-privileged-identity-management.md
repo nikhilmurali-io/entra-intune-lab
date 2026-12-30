@@ -92,6 +92,14 @@ The exact justification text was not recorded and is not needed for reproduction
 - Review role settings before reusing the pattern for more sensitive roles.
 - No permanent active assignment was left as the intended design.
 
-## Evidence note
+## Evidence
 
-Evidence should show eligible assignment, activation settings, and activated assignment with end time. Redact tenant domain and sign-in names.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![Intune Administrator PIM role settings: four-hour maximum activation, Azure MFA required, and justification required.](../../evidence/10-pim-role-settings.png)
+
+*Intune Administrator PIM role settings: four-hour maximum activation, Azure MFA required, and justification required.*
+
+![Active PIM assignment showing Intune Administrator, Direct membership, Activated state, and activation end time. Tenant scope name is redacted.](../../evidence/10-pim-active-assignment.png)
+
+*Active PIM assignment showing Intune Administrator, Direct membership, Activated state, and activation end time. Tenant scope name is redacted.*

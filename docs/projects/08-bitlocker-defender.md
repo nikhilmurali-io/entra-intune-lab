@@ -160,6 +160,18 @@ Removing the virtual DVD device resolved the bootable-media detection.
 - To roll back in a lab, suspend or decrypt BitLocker through supported Windows/Intune methods, remove the policy assignment, sync, and verify encryption state. This rollback was not performed.
 - Keep the pre-encryption checkpoint until the encrypted state and recovery path are understood; checkpoint handling for an encrypted VM should be planned carefully.
 
-## Evidence note
+## Evidence
 
-Private evidence includes Defender status, policy success, BitLocker policy success, Event 853 diagnosis, TPM state, and final encrypted/escrowed validation. Redact tenant domain, sign-in names, device/object IDs, serial number, and recovery-key IDs. Never publish the recovery key.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![WIN-Defender-Antivirus-Baseline check-in status Succeeded 1 with zero Error, Conflict, Not applicable, and In Progress; assignment to LAB-IT-Users is visible.](../../evidence/08-defender-policy-succeeded.png)
+
+*WIN-Defender-Antivirus-Baseline check-in status Succeeded 1 with zero Error, Conflict, Not applicable, and In Progress; assignment to LAB-IT-Users is visible.*
+
+![Final encryption report for LAB-WIN11-AP01: TPM 2.0, Encryption readiness Ready, and Encryption status Encrypted. Sign-in name is redacted.](../../evidence/08-encryption-report-encrypted.png)
+
+*Final encryption report for LAB-WIN11-AP01: TPM 2.0, Encryption readiness Ready, and Encryption status Encrypted. Sign-in name is redacted.*
+
+![LAB-WIN11-AP01 shown Compliant and Corporate, with device configuration Succeeded 4, compliance Compliant 2, and managed app Installed 1. Management name, sign-in name, and serial number are redacted.](../../evidence/08-device-compliant-corporate.png)
+
+*LAB-WIN11-AP01 shown Compliant and Corporate, with device configuration Succeeded 4, compliance Compliant 2, and managed app Installed 1. Management name, sign-in name, and serial number are redacted.*

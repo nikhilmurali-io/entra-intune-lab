@@ -97,6 +97,14 @@ No real risky sign-in or high-risk user event was simulated. This project valida
 - Do not remove the emergency-access exclusion while the policies are enforced.
 - No rollback was performed.
 
-## Evidence note
+## Evidence
 
-Evidence should show CA04/CA05 settings and CA01–CA05 On. Redact tenant domain, sign-in names, and object IDs.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![CA01 through CA05 all shown On, including CA04 sign-in-risk and CA05 user-risk policies.](../../evidence/11-ca01-ca05-all-on.png)
+
+*CA01 through CA05 all shown On, including CA04 sign-in-risk and CA05 user-risk policies.*
+
+![Conditional Access What If evaluation showing CA04 and CA05 among the policies that will apply. This validates policy logic; it does not simulate a real risky sign-in or compromised account.](../../evidence/11-what-if-ca04-ca05-apply.png)
+
+*Conditional Access What If evaluation showing CA04 and CA05 among the policies that will apply. This validates policy logic; it does not simulate a real risky sign-in or compromised account.*

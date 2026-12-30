@@ -74,6 +74,10 @@ To complete this project:
 - If the recurring review is no longer wanted, stop or delete the review series using Identity Governance controls and confirm group membership afterwards.
 - Do not mark this project complete based only on review creation.
 
-## Evidence note
+## Evidence
 
-Future evidence should show the review settings, In progress state, reviewer decision, result, and continued group membership. Redact administrator/test-user sign-in names, tenant domain, and object IDs.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![LAB-IT-Users Monthly Access Review created for the LAB-IT-Users group. Status is Not started, so this image proves creation only; reviewer decision and result validation are still pending.](../../evidence/12-access-review-created-not-started.png)
+
+*LAB-IT-Users Monthly Access Review created for the LAB-IT-Users group. Status is Not started, so this image proves creation only; reviewer decision and result validation are still pending.*

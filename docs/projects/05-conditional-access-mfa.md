@@ -172,6 +172,14 @@ The enforced test sign-in was at approximately 1:00 p.m. EST; the log timestamp 
 - Do not delete the emergency-access group or break-glass account while Conditional Access policies depend on that exclusion.
 - If returning to security defaults, first disable the Conditional Access policies that conflict with that model, then re-enable security defaults and validate sign-in. This rollback was not performed.
 
-## Evidence note
+## Evidence
 
-Private evidence includes What If, report-only sign-in result, three report-only policies, three policies On, and enforced MFA sign-in log. Crop or redact tenant domain, sign-in names, tenant/object/request/correlation/session IDs, IP/location, and contact email before publishing.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![CA01, CA02, and CA03 shown in the On state after report-only validation.](../../evidence/05-conditional-access-policies-on.png)
+
+*CA01, CA02, and CA03 shown in the On state after report-only validation.*
+
+![Sign-in Conditional Access result: CA01 MFA Success; CA02 and CA03 Not applied for this sign-in, as expected.](../../evidence/05-ca01-mfa-success.png)
+
+*Sign-in Conditional Access result: CA01 MFA Success; CA02 and CA03 Not applied for this sign-in, as expected.*

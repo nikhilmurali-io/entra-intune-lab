@@ -145,6 +145,14 @@ Lesson: treat all-zero profile reporting as possible lag until device check-in a
 - To roll back compliance, remove the assignment; expect the default-policy `65001` condition to return if no other custom compliance policy is assigned.
 - No rollback was performed in the lab because later projects depend on these baselines.
 
-## Evidence note
+## Evidence
 
-Private evidence includes the initial `65001` state, policy properties and assignment, compliance report, per-setting compliance, Settings Catalog values, sync result, and per-setting configuration success. Redact sign-in names, tenant domain, device/Exchange IDs, and serial number before publishing.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![WIN-Compliance-Baseline per-setting result: all seven settings shown Compliant.](../../evidence/02-compliance-per-setting-compliant.png)
+
+*WIN-Compliance-Baseline per-setting result: all seven settings shown Compliant.*
+
+![Configuration baseline per-setting result: all six settings shown Succeeded.](../../evidence/02-configuration-per-setting-succeeded.png)
+
+*Configuration baseline per-setting result: all six settings shown Succeeded.*

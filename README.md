@@ -90,7 +90,7 @@ This repository intentionally excludes:
 - Local administrator passwords
 - Site keycodes, licence keys, passwords, IP addresses, and contact details
 
-Screenshots are not copied into this draft. See [evidence/README.md](evidence/README.md) for the evidence and redaction process. Selected screenshots should be added only after individual review and approval.
+Selected cropped/redacted screenshots are included under [evidence/](evidence/README.md) and embedded in each project runbook. Raw originals and tenant/device identifiers are not included.
 
 ## Skills demonstrated
 

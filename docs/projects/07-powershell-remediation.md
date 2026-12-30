@@ -126,6 +126,18 @@ Intune reporting initially showed Device status 0 and User status 0 because repo
 - To roll back the device state, set the service startup type back to Automatic and start it, either manually as an administrator or through a separate approved script/policy.
 - No rollback was performed because the hardened state was the intended lab result.
 
-## Evidence note
+## Evidence
 
-Private evidence shows Spooler Running/Automatic before, Stopped/Disabled after, and Intune Device/User Succeeded. Crop or redact tenant username/sign-in name before publishing.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![Before state: Print Spooler Running with Automatic start type.](../../evidence/07-spooler-before.png)
+
+*Before state: Print Spooler Running with Automatic start type.*
+
+![After state: Print Spooler Stopped with Disabled start type.](../../evidence/07-spooler-after.png)
+
+*After state: Print Spooler Stopped with Disabled start type.*
+
+![Intune platform-script status: device Succeeded 1 / Error 0 and user Succeeded 1 / Error 0.](../../evidence/07-intune-script-succeeded.png)
+
+*Intune platform-script status: device Succeeded 1 / Error 0 and user Succeeded 1 / Error 0.*

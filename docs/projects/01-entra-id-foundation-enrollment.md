@@ -153,6 +153,14 @@ The device overview initially showed a device-compliance error. This was later d
 - Do not delete the Entra or Intune device record merely because a portal details page temporarily returns 404; first check for a single device record and allow replication time.
 - If rebuilding, remove the device from management using the supported retire/wipe/delete sequence for the scenario rather than deleting cloud records first. The exact rebuild sequence was not needed or recorded in this project.
 
-## Evidence note
+## Evidence
 
-Private originals show the licensed test user, group membership, automatic-enrollment scope, Entra-joined VM, and Intune device overview. Publish only cropped/redacted copies with sign-in names, tenant domain, object/device/product IDs, password rows, and serial number removed.
+Selected screenshots were cropped/redacted to remove tenant and device identifiers before inclusion.
+
+![Automatic enrollment scoped to Some users with one group selected. The selected group is documented in the steps above; its name is not expanded in this cropped view.](../../evidence/01-automatic-enrollment-scope.png)
+
+*Automatic enrollment scoped to Some users with one group selected. The selected group is documented in the steps above; its name is not expanded in this cropped view.*
+
+![LAB-WIN11-01 enrolled in Intune and shown as Compliant and Corporate. Management name, sign-in name, and serial number are redacted.](../../evidence/01-device-corporate-compliant.png)
+
+*LAB-WIN11-01 enrolled in Intune and shown as Compliant and Corporate. Management name, sign-in name, and serial number are redacted.*
